@@ -1,0 +1,746 @@
+/* ==========================================================================
+   GLOBAL RESET & ADVANCED BRIGHT RESTAURANT THEME
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  
+  color: #111111;
+  overflow-x: hidden;
+}
+
+/* Navigation Menu */
+.navbar {
+  height: 80px;
+  background-color: #000000;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.logo h1 {
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 28px;
+  letter-spacing: 0.5px;
+}
+
+.logo span {
+  color: tomato;
+}
+
+.navlist {
+  display: flex;
+  gap: 25px;
+}
+
+.navlist a {
+  text-decoration: none;
+  color: #cbd5e1;
+  transition: 0.3s ease;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.navlist a:hover {
+  color: tomato;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+.nav-btn {
+  display: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   DESKTOP VIEWPORTS LAYOUTS
+   ========================================================================== */
+
+/* Hero Banner Layout */
+.page1 {
+  height: 90vh;
+  background:url("background.jpg") no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.page1-text h1 {
+  font-size: 55px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.page1-text p {
+  font-size: 22px;
+  margin-top: 10px;
+  font-weight: 400;
+}
+
+.page1 button {
+  margin-top: 25px;
+  padding: 14px 35px;
+  background: #ff6b00;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 6px 20px rgba(255, 107, 0, 0.4);
+}
+
+.page1 button:hover {
+  background: #e05e00;
+  transform: translateY(-2px);
+}
+
+/* Chef Specials Layout */
+.special {
+  padding: 80px 5%;
+  text-align: center;
+  background: #ffffff;
+}
+
+.special h2 {
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dish {
+  flex: 1;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 20px;
+  border: 1px solid #eaeaea;
+  overflow: hidden;
+  transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.dish:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+.dish img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.dish h3 {
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.menu-btn {
+  margin-top: 40px;
+  padding: 14px 35px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.menu-btn:hover {
+  background: black;
+  transform: scale(1.05);
+}
+
+/* About Layout Panel */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 90px 5%;
+  gap: 60px;
+  background: #fafafa;
+}
+
+.about-img img {
+  width: 420px;
+  border-radius: 24px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.about-text {
+  max-width: 500px;
+}
+
+.about-text h1 {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #555555;
+  margin-bottom: 25px;
+}
+
+.about-text button {
+  padding: 14px 35px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Core Restaurant Grid Menu Layout */
+.menu {
+  padding: 80px 5%;
+  text-align: center;
+  background: #ffffff;
+}
+
+.menu h1 {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 40px;
+}
+
+.menu-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.menu-card {
+  width: 270px;
+  background: white;
+  border-radius: 20px;
+  border: 1px solid #ececec;
+  overflow: hidden;
+  padding-bottom: 20px;
+  transition: 0.3s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.menu-card h3 {
+  font-size: 18px;
+  margin: 15px 0 5px 0;
+}
+
+.menu-card p {
+  color: red;
+  font-weight: 800;
+  font-size: 16px;
+}
+
+/* Reservation Form UI */
+
+/* ==========================================================================
+   UPDATED BRIGHT & ATTRACTIVE PANEL COMBO (RESERVATION, REVIEWS, CONTACT)
+   ========================================================================== */
+
+/* 1. Reservation Section - Bright Warm Coral Base */
+.reservation {
+  padding: 90px 5%;
+  text-align: center;
+  background-color: #ff8e3c; /* Bright Energetic Orange */
+  position: relative;
+}
+
+.reservation h1 {
+  font-size: 42px;
+  font-weight: 800;
+  color: #000000;
+  margin-bottom: 35px;
+  letter-spacing: 1px;
+}
+
+.res-form {
+  max-width: 480px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: #ffffff; /* Contrast Clean White Card */
+  padding: 45px 40px;
+  border-radius: 24px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.res-form input {
+  padding: 16px;
+  border: 2px solid #fcecd7;
+  background-color: #fafafa;
+  border-radius: 12px;
+  outline: none;
+  font-size: 15px;
+  font-weight: 600;
+  color: #000000;
+  transition: 0.3s ease;
+}
+
+.res-form input:focus {
+  border-color: #ff6b00;
+  background-color: #ffffff;
+}
+
+.res-form button {
+  padding: 16px;
+  background: #000000; /* Solid Black Action Button */
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.res-form button:hover {
+  background: #ff0000; /* Vibe shift to intense red on hover */
+  transform: translateY(-2px);
+}
+
+
+/* 2. Reviews Section - Premium Dark/Neon Contrast */
+.reviews {
+  padding: 90px 5%;
+  text-align: center;
+  background-color: #000000; /* Sharp Deep Midnight Panel */
+}
+
+.reviews h1 {
+  font-size: 42px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 45px;
+}
+
+.review-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.review-card {
+  flex: 1;
+  background: #1a1a1a; /* Dark Translucent Card Material */
+  padding: 35px 30px;
+  border-radius: 22px;
+  text-align: left;
+  border: 1px solid #333333;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 180, 216, 0.2); /* Subtle Cyan glow on hover */
+}
+
+.review-card p {
+  font-style: italic;
+  color: #e0e0e0;
+  font-size: 16px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.review-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #00b4d8; /* Electric Cyan Accent */
+  margin-bottom: 10px;
+}
+
+.stars {
+  color: #ffb703; /* Radiant Gold Stars */
+  font-size: 16px;
+  display: flex;
+  gap: 4px;
+}
+
+
+/* 3. Contact Section - Bright Teal Frame */
+.contact {
+  padding: 90px 5%;
+  text-align: center;
+  background-color: #00b4d8; /* Pop Teal Ribbon look from mock image */
+}
+
+.contact h1 {
+  font-size: 42px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 40px;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+}
+
+.contact-info {
+  background: #ffffff; /* Ultra Contrast Pop-up Box */
+  color: #111111;
+  padding: 45px 60px;
+  border-radius: 24px;
+  text-align: center;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.contact-info h3 {
+  font-size: 26px;
+  font-weight: 800;
+  color: #ff6b00; /* Vivid Hot Crimson Heading */
+  margin-bottom: 25px;
+  text-transform: uppercase;
+}
+
+.contact-info p {
+  margin: 18px 0;
+  font-size: 17px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.contact-info i {
+  color: #00b4d8; /* Teal Accent back on Icons */
+  font-size: 20px;
+  background: #f0fafd;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+/* ==========================================================================
+   3. BRIGHT & ATTRACTIVE PANEL OVERLAYS (MATCHING THE ATTACHED DESIGN)
+   ========================================================================== */
+
+/* Testimonials Panel with Rainbow Gradients */
+.testimonials {
+  padding: 80px 5%;
+  background-color: #fcd59e; /* Hot Bright Amber Ribbon Frame */
+  text-align: center;
+}
+
+.testimonials h1 {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 40px;
+}
+
+.testi-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.testi-card {
+  flex: 1;
+  padding: 30px;
+  border-radius: 22px;
+  text-align: left;
+  color: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease;
+}
+
+.testi-card:hover {
+  transform: translateY(-6px);
+}
+
+.card-orange { background: linear-gradient(135deg, #ff6b00, #ff8e3c); }
+.card-teal   { background: linear-gradient(135deg, #00b4d8, #0077b6); }
+.card-red    { background: linear-gradient(135deg, #b7094c, #a01a58); }
+
+.stars-emoji {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.testi-card h4 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.verified {
+  background: white;
+  color: black;
+  font-size: 11px;
+  padding: 2px 5px;
+  border-radius: 50%;
+}
+
+.testi-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* Newsletter Embedded Teal Band Across Grid */
+.newsletter {
+  padding: 0 5%;
+  background: #00b4d8; /* Bright Cyan Neon Strip from mock image */
+  height: 110px;
+  display: flex;
+  align-items: center;
+  margin-top: 60px;
+  margin-bottom: -55px;
+  position: relative;
+  z-index: 10;
+}
+
+.news-box {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 35px 50px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.news-box h2 {
+  font-size: 26px;
+  font-weight: 800;
+  max-width: 550px;
+}
+
+.subscribe {
+  display: flex;
+  background: white;
+  padding: 6px;
+  border-radius: 50px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.subscribe input {
+  flex: 1;
+  padding: 10px 15px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  background: transparent;
+}
+
+.subscribe button {
+  padding: 12px 25px;
+  background-color: #ff0000; /* Intense Red Button element */
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Master Premium Footer */
+.footer {
+  background-color: #111111;
+  color: #ffffff;
+  padding: 130px 5% 40px 5%;
+  position: relative;
+  z-index: 1;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 30px;
+  border-bottom: 1px solid #2c2c2c;
+  padding-bottom: 40px;
+}
+
+.footer .col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer .col:first-child { max-width: 280px; }
+
+.footer .col h3 {
+  font-size: 26px;
+  font-weight: 800;
+  color: #ff8e3c;
+}
+
+.footer .col h4 {
+  font-size: 15px;
+  text-transform: uppercase;
+  color: #ff8e3c;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.footer .col p {
+  font-size: 15px;
+  color: #b3b3b3;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.footer .col p:hover { color: white; }
+.copy {
+  text-align: center;
+  font-size: 14px;
+  color: #666666;
+  margin-top: 30px;
+}
+
+/* ==========================================================================
+   4. DEVICE BREAKPOINTS RESPONSIVENESS
+   ========================================================================== */
+
+/* Responsive Media Tablet Viewports */
+@media screen and (max-width: 992px){
+  .navlist {
+    display: none;
+    position: absolute;
+    top: 80px;
+    right: 0;
+    background-color: #000000;
+    flex-direction: column;
+    width: 220px;
+    padding: 25px;
+    gap: 20px;
+  }
+
+  #menu-toggle:checked ~ .navlist {
+    display: flex;
+  }
+
+  .nav-btn {
+    display: block;
+  }
+}
+
+/* Mobile Screens Adjustments (800px and below) */
+@media (max-width: 800px) {
+  .logo {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Flex items converted into absolute single columns stack flow */
+  .cards, .about, .menu-container, .review-container, .contact-container, .testi-container, .footer-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .page1 h1 { font-size: 32px; }
+  .special h2, .about-text h1, .menu h1, .reservation h1, .reviews h1, .contact h1, .testimonials h2 { font-size: 26px; }
+
+  .dish, .menu-card, .review-card, .contact-info, .testi-card {
+    width: 95%;
+    max-width: 380px;
+  }
+
+  .about-img img { width: 100%; }
+
+  /* Newsletter Module Rescaling for Small Displays */
+  .newsletter {
+    height: auto;
+    padding: 25px 15px;
+    margin-bottom: -100px;
+  }
+
+  .news-box {
+    flex-direction: column;
+    padding: 30px 20px;
+    text-align: center;
+  }
+
+  .subscribe {
+    max-width: 100%;
+    flex-direction: column;
+    background: transparent;
+    gap: 10px;
+  }
+
+  .subscribe input {
+    background: white;
+    border-radius: 50px;
+  }
+
+  .footer {
+    padding-top: 150px;
+    text-align: center;
+  }
+}

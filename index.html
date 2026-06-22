@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tasty Bites | Premium Restaurant</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+  <div class="navbar">
+    <div class="logo">
+      <h1>Tasty<span>Bites</span></h1>
+    </div>
+
+    <input type="checkbox" id="menu-toggle">
+
+    <div class="navlist">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Menu</a>
+      <a href="#">Reservation</a>
+      <a href="#">Review</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <div class="nav-right">
+      <label for="menu-toggle" class="nav-btn">
+        <i class="fa-solid fa-bars"></i>
+      </label>
+    </div>
+  </div>
+
+  <section class="page1">
+    <div class="page1-text">
+      <h1>Welcome to Tasty Bites</h1>
+      <p>Delicious Food Made With Love</p>
+      <button>Book a Table</button>
+    </div>
+  </section>
+
+  <section class="special">
+    <h2>Chef's Special</h2>
+    <div class="cards">
+      <div class="dish">
+        <img src="home1.jpg" alt="Special Briyani">
+        <h3>Special Briyani</h3>
+      </div>
+      <div class="dish">
+        <img src="home2.jpg" alt="Spicy Chicken">
+        <h3>Spicy Chicken</h3>
+      </div>
+      <div class="dish">
+        <img src="home3.jpg" alt="Italian Pasta">
+        <h3>Italian Pasta</h3>
+      </div>
+    </div>
+    <button class="menu-btn">View Full Menu</button>
+  </section>
+
+  <section class="about">
+    <div class="about-img">
+      <img src="about.jpg" alt="About Us">
+    </div>
+    <div class="about-text">
+      <h1>About Us</h1>
+      <p>
+        Welcome to Tasty Bites! We serve delicious food made with love and fresh ingredients.
+        Our mission is to give the best dining experience with quality and taste.
+      </p>
+      <button>Explore Menu</button>
+    </div>
+  </section>
+
+  <section class="menu">
+    <h1>Our Menu</h1>
+    <div class="menu-container">
+      <div class="menu-card">
+        <img src="home1.jpg" alt="Chicken Biryani">
+        <h3>Chicken Biryani</h3>
+        <p>250</p>
+      </div>
+      <div class="menu-card">
+        <img src="home2.jpg" alt="Spicy Chicken">
+        <h3>Spicy Chicken</h3>
+        <p>200</p>
+      </div>
+      <div class="menu-card">
+        <img src="home3.jpg" alt="Italian Pasta">
+        <h3>Italian Pasta</h3>
+        <p>180</p>
+      </div>
+      <div class="menu-card">
+        <img src="Grilled.jpg" alt="Grilled Chicken">
+        <h3>Grilled Chicken</h3>
+        <p>220</p>
+      </div>
+      <div class="menu-card">
+        <img src="Salad.jpg" alt="Veg Salad">
+        <h3>Veg Salad</h3>
+        <p>120</p>
+      </div>
+      <div class="menu-card">
+        <img src="drinks.jpg" alt="Cold Drinks">
+        <h3>Cold Drinks</h3>
+        <p>80</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="reservation">
+    <h1>Book a Table</h1>
+    <form class="res-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <input type="date" required>
+      <input type="time" required>
+      <input type="number" placeholder="No. of People" required>
+      <button type="submit">Reserve Now</button>
+    </form>
+  </section>
+
+  <section class="reviews">
+    <h1>Customer Reviews</h1>
+    <div class="review-container">
+      <div class="review-card">
+        <p>"Amazing food and great service!"</p>
+        <h3>- Yukesh</h3>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+          <i class="fa-regular fa-star"></i>
+        </div>
+      </div>
+      <div class="review-card">
+        <p>"Best restaurant experience ever."</p>
+        <h3>- Bharathi</h3>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+        </div>
+      </div>
+      <div class="review-card">
+        <p>"Loved the ambiance and taste."</p>
+        <h3>- Siva Ganesh</h3>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+          <i class="fa-regular fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h1>Contact Us</h1>
+    <div class="contact-container">
+      <div class="contact-info">
+        <h3>Get in Touch</h3>
+        <p><i class="fa-solid fa-location-dot"></i> <span>Karur, India</span></p>
+        <p><i class="fa-solid fa-phone"></i> <span>+91 98765 43210</span></p>
+        <p><i class="fa-solid fa-envelope"></i> <span>tastybites@email.com</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h2>OUR HAPPY CUSTOMERS</h2>
+    <div class="testi-container">
+      <div class="testi-card card-orange">
+        <div class="stars-emoji">⭐⭐⭐⭐⭐</div>
+        <h4>Sarah M. <span class="verified">✔</span></h4>
+        <p>I'm blown away by the quality and style of the clothes I received.</p>
+      </div>
+      <div class="testi-card card-teal">
+        <div class="stars-emoji">⭐⭐⭐⭐⭐</div>
+        <h4>Alex K. <span class="verified">✔</span></h4>
+        <p>Finding clothes that align with my personal style is easy now.</p>
+      </div>
+      <div class="testi-card card-red">
+        <div class="stars-emoji">⭐⭐⭐⭐⭐</div>
+        <h4>James L. <span class="verified">✔</span></h4>
+        <p>The selection is always on point with the latest trends.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <div class="news-box">
+      <h2>STAY UP TO DATE ABOUT OUR LATEST OFFERS</h2>
+      <div class="subscribe">
+        <input type="email" placeholder="Enter your email address">
+        <button>Subscribe to Newsletter</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="col">
+        <h3>SHOP.CO</h3>
+        <p>We have clothes that suits your style.</p>
+      </div>
+      <div class="col">
+        <h4>Company</h4>
+        <p>About</p>
+        <p>Features</p>
+        <p>Works</p>
+      </div>
+      <div class="col">
+        <h4>Help</h4>
+        <p>Support</p>
+        <p>Delivery</p>
+        <p>Terms</p>
+      </div>
+      <div class="col">
+        <h4>FAQ</h4>
+        <p>Account</p>
+        <p>Orders</p>
+        <p>Payments</p>
+      </div>
+    </div>
+    <p class="copy">© 2026 Shop.co All Rights Reserved | Tasty Bites <i class="fa-solid fa-heart" style="color: red;"></i></p>
+  </footer>
+
+</body>
+</html>
